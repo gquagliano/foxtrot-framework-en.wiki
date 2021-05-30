@@ -1,3 +1,36 @@
+Your app code will be located at `[foxtrot-directory]/desarrollo/aplicaciones/[app-name]` (*desarrollo* meaning *development*, and *aplicaciones* *apps*).
 
+Your client-side code will be inside the `cliente` (*client*) folder.
+
+![](img/directorios.jpg)
+
+For now, all you need to know is that `aplicacion.js` (*app*.js) contains the main controller for your app (most of the code inside is sample code, you don't need to write anything in your controller to make the app run), and that inside `controladores` (*controllers*) you will find a `js` file for each one of your views, containing their controllers.
+
+In each controller, you'll find a `this.listo` function. This functions runs when the view is fully loaded. *Note:* There are several other events.
+
+### Calling a function after an event
+
+1. Place a button ![](img/iconos/boton.jpg)
+
+2. Double-click the button to write some text.
+
+3. Set the properties *Tipo* (*Type*) to *Botón* (*Button*) to switch from a regular link to a button, and *Estilo* (*Style*) to *Primario* (*Primary*). These are for aesthetic purposes only.
+
+4. Set the property *Click* to `buttonClicked`, leaving the dropdown blank.
+
+![](img/propiedades.jpg)
+
+5. Save ![](img/gestor/guardar.png)
+
+6. Open your view's controller at `cliente/controladores/inicio.jpg`. All that's left to do, is write the function `buttonClicked`. Don't forget to save afterwards. For example:
+
+    this.buttonClicked=function() {
+        //lets use a Foxtrot's utility to display a message, just like alert()
+        ui.alerta("You clicked the button!");
+    };
+
+  ![](img/codigo.jpg)
+
+7. Go back to the app manager, launch the view ![](img/gestor/ejecutar.jpg) and click the button!
 
 **Next:** [UI and backend code integration overview](UI-and-backend-code-integration-overview)
