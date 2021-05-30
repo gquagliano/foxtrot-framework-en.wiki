@@ -45,4 +45,6 @@ In each controller, you'll find a `this.listo` function. This functions run when
 
     For instance, if you have a text field named `myField`, you could set its value programmatically with: `componentes.myField.valor("the value");`.
 
+**See also:** [Creating a data table](Working-with-a-database-overview#fetching-and-displaying-data)
+
 **Next:** [UI and backend code integration overview](UI-and-backend-code-integration-overview)
