@@ -1,6 +1,6 @@
 Welcome to the Foxtrot English Wiki!
 
-# Index
+## Index
 
 - [What is Foxtrot?](What-is-Foxtrot)
 - [Installing Foxtrot](Installing-Foxtrot)
@@ -11,3 +11,7 @@ Welcome to the Foxtrot English Wiki!
   - [UI and backend code integration overview](UI-and-backend-code-integration-overview)
   - [Working with a database overview](Working-with-a-database-overview)
 - [Advanced topics overview](Advanced-topics-overview)
+
+### Full wiki (in spanish)
+
+https://github.com/gquagliano/foxtrot-framework/wiki
