@@ -18,6 +18,8 @@ There are several ways in which your UI or your JavaScript code can interact wit
 
     *Note:* All the `public` methods inside a `.pub.php` file can be called from the UI. Use non-public controllers to place private and *public-at-the-server-but-hidden-from-the-ui* methods.
 
+    *Note:* The other files inside `servidor/controladores` are just samples from the sample app. See `README.md` (in spanish) for more info.
+
 Right now, there's not much we can do here, so lets move to the next part.
 
 ### Call a JS function from the backend
