@@ -53,13 +53,15 @@ You can *double click* the components that contain text (a text block, a button 
 
 - You can hold a component over another for a second to reveal extra placement options. The blue zones let you place the component before or after another, while the yellow areas let you place the component before or after *its parent*.
 
-  ![](img/zonas.jpg)
+    ![](img/zonas.jpg)
 
 - You can right-click a component to select any of its ancestors. Or you can hold `ctrl` and click a component to select its parent (you can do this multiple times).
 
+    ![](img/menu.jpg)
+
 - After you selected a component, you can use the handles not only to move them, but also to drop other components inside of it.
 
-  ![](img/asa.jpg)
+    ![](img/asa.jpg)
 
 - You can set the view's metadata and other properties of the view's body by clicking on the background.
 
