@@ -128,7 +128,7 @@ After any change in your model or your entities, run *Sync model* ![](img/gestor
 
         this.listo=function() {
             this.servidor.getNames(function(list) {
-                //TODO
+                componentes.table.establecerDatos(list);
             });
         };
 
