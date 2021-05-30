@@ -58,7 +58,7 @@ Right now, there's not much we can do here, so lets move to the next part.
 
 4. Select the button and change *the dropdown* of the *Click* property to *enviar:* (*submit:*) and the value of the property to `saveName`.
 
-    ![](img/propiedades-4.jpg)
+    ![](img/propiedades-5.jpg)
 
 5. Go to the backend controller at `servidor/controladores/inicio.pub.php` and create the `saveName` method with one parameter `$data`. The parameter will contain the values of *all the named* components.
 
