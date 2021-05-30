@@ -18,7 +18,7 @@ In each controller, you'll find a `this.listo` function. This functions run when
 
 4. Set the property *Click* to `buttonClicked`, leaving the dropdown blank.
 
-![](img/propiedades.jpg)
+    ![](img/propiedades.jpg)
 
 5. Save ![](img/gestor/guardar.png).
 
@@ -30,7 +30,7 @@ In each controller, you'll find a `this.listo` function. This functions run when
             ui.alerta("You clicked the button!");
         };
 
-  ![](img/codigo.jpg)
+    ![](img/codigo.jpg)
 
 7. Go back to the app manager, launch the view ![](img/gestor/ejecutar.png) and click the button!
 
@@ -38,7 +38,7 @@ In each controller, you'll find a `this.listo` function. This functions run when
 
 1. Select the component and set the property *Nombre* (*Name*).
 
-  ![](img/propiedades-3.jpg)
+    ![](img/propiedades-3.jpg)
 
 2. From the JS controller, you can use `componentes.[name_of_the_component]` to access its instance. There are many common properties and methods (functions), as well as specific ones for each component. See: [JSDOC](https://github.com/gquagliano/foxtrot-framework/wiki/jsdoc-indice) (in spanish).  
 
