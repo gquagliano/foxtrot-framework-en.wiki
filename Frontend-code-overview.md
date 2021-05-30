@@ -34,4 +34,14 @@ In each controller, you'll find a `this.listo` function. This functions run when
 
 7. Go back to the app manager, launch the view ![](img/gestor/ejecutar.png) and click the button!
 
+### Accessing components from code
+
+1. Select the component and set the property *Nombre* (*Name*).
+
+  ![](img/propiedades-3.jpg)
+
+2. From the JS controller, you can use `componentes.[name_of_the_component]` to access its instance. There are many common properties and methods (functions), as well as specific ones for each component. See: [JSDOC](https://github.com/gquagliano/foxtrot-framework/wiki/jsdoc-indice) (in spanish).
+
+  For instance, if you have a text field named `myField`, you could set its value programmatically with: `componentes.myField.valor("the value");`.
+
 **Next:** [UI and backend code integration overview](UI-and-backend-code-integration-overview)
