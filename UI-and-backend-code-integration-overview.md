@@ -73,6 +73,8 @@ Right now, there's not much we can do here, so lets move to the next part.
             ui.alerta("Hi "+name+"!");
         };
 
+    ![](img/codigo-3.jpg)
+
 7. Reload the view, write your name and click the button!
 
     *Note:* It may happen too fast on localhost. What's happening is that the UI is sending the data to `saveName` on the server, and then the server is calling `sayHi('your name')` on the client, which in turn displays the message.
