@@ -2,7 +2,7 @@ Welcome to the Foxtrot English Wiki!
 
 # Index
 
-- [What is Foxtrot?](What-is- Foxtrot)
+- [What is Foxtrot?](What-is-Foxtrot)
 - [Installing Foxtrot](Installing-Foxtrot)
 - Quick start guide
   - [App manager overview](App-manager-overview)
