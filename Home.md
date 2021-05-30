@@ -18,4 +18,4 @@ https://github.com/gquagliano/foxtrot-framework/wiki
 
 ### Sample app
 
-You can download the results of what we saw on the overview [here: ejemplo.zip](ejemplo.zip) (extract the folder inside `desarrollo/aplicaciones`).
+You can download the results of what we saw on the overview: [ejemplo.zip](ejemplo.zip) (extract the folder inside `desarrollo/aplicaciones`).
