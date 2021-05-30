@@ -1,4 +1,4 @@
-# Prerequisites
+### Prerequisites
 
 The only prerequisite is to have a **local PHP 7 web server** running.
 
@@ -6,7 +6,7 @@ A quick and easy way to set up a local testing/development server, specially on 
 
 Also, note that only *up-to-date modern browsers are supported* and that so far testing has been done on WebKit browsers (Opera, Chrome, new Edge) only.
 
-# Downloading and building Foxtrot
+### Downloading and building Foxtrot
 
 We don't offer pre-built releases yet. But building Foxtrot only takes one click.
 
@@ -26,11 +26,11 @@ We don't offer pre-built releases yet. But building Foxtrot only takes one click
 
 If you see the following message, it's done.
 
-# Opening the app manager
+### Opening the app manager
 
 Open http://localhost/foxtrot-framework-master/gestor in your browser.
 
-# Running the current app
+### Running the current app
 
 Open http://localhost/foxtrot-framework-master/desarrollo in your browser. No compilation or building process is required.
 
