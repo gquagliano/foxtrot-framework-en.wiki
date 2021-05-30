@@ -45,7 +45,7 @@ With Foxtrot ORM you can:
 
     ![](img/codigo-5.jpg)
 
-6. Go to the app manager and click *Sync model* ![](img/gestor/sincronizar.png) and then *Aceptar* (*OK*).
+6. Go to the app manager, click *Sync model* ![](img/gestor/sincronizar.png) and then *Aceptar* (*OK*).
 
     ![](img/phpmyadmin.jpg)
 
