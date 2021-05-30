@@ -20,7 +20,7 @@ In each controller, you'll find a `this.listo` function. This functions run when
 
 ![](img/propiedades.jpg)
 
-5. Save ![](img/gestor/guardar.png)
+5. Save ![](img/gestor/guardar.png).
 
 6. Open your view's controller at `cliente/controladores/inicio.jpg`. All that's left to do, is write the function `buttonClicked`. Don't forget to save afterwards. For example:
 
@@ -40,8 +40,8 @@ In each controller, you'll find a `this.listo` function. This functions run when
 
   ![](img/propiedades-3.jpg)
 
-2. From the JS controller, you can use `componentes.[name_of_the_component]` to access its instance. There are many common properties and methods (functions), as well as specific ones for each component. See: [JSDOC](https://github.com/gquagliano/foxtrot-framework/wiki/jsdoc-indice) (in spanish).
+2. From the JS controller, you can use `componentes.[name_of_the_component]` to access its instance. There are many common properties and methods (functions), as well as specific ones for each component. See: [JSDOC](https://github.com/gquagliano/foxtrot-framework/wiki/jsdoc-indice) (in spanish).  
 
-  For instance, if you have a text field named `myField`, you could set its value programmatically with: `componentes.myField.valor("the value");`.
+    For instance, if you have a text field named `myField`, you could set its value programmatically with: `componentes.myField.valor("the value");`.
 
 **Next:** [UI and backend code integration overview](UI-and-backend-code-integration-overview)
