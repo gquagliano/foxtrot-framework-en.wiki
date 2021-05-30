@@ -16,4 +16,4 @@ For the time being, the editor features the ability to **access data**, **run JS
 
 Thank you!
 
-**Next:** [Installing Foxtrot](Installing-Foxtrot)
+**Next:** [Installing Foxtrot](Installing-Foxtrot) | [What else can Foxtrot do?](Advanced-topics-overview)
