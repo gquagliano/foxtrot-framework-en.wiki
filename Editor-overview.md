@@ -63,6 +63,7 @@ Selecting a component, you will see the property list on the toolbox on the righ
  
 ### Future (planned)
 
+- Implement disabled components.
 - Undo and redo options.
 - Preview (run without saving).
 - Format toolbar when editing text.
