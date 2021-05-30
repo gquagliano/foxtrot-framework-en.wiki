@@ -57,7 +57,7 @@ After any change in your model or your entities, run *Sync model* ![](img/gestor
 
 ### Accessing the model and inserting data
 
-1. Go to the `saveName` function in `index.pub.php`. Lets ask Foxtrot for an instance of our model `names` and save the data we got from the UI.
+1. Continuing with [our app](Frontend-code-overview), go to the `saveName` function in `index.pub.php`. Lets ask Foxtrot for an instance of our model `names` and save the data we got from the UI.
 
         \foxtrot::fabricarModelo('names')  //create model 'names'
             ->establecerValores($data)     //set values from $data
