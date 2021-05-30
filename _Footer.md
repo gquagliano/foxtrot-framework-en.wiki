@@ -1,0 +1,1 @@
+Thank you for trying Foxtrot! Don't hesitate con write us if you have any questions, comments or issues: [Discussions](discussions) | [Issues](issues) | [Email](contacto@foxtrot.ar)
