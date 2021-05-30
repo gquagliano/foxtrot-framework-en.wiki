@@ -22,7 +22,7 @@ In each controller, you'll find a `this.listo` function. This functions run when
 
 5. Save ![](img/gestor/guardar.png).
 
-6. Open your view's controller at `cliente/controladores/inicio.jpg`. All that's left to do, is write the function `buttonClicked`. Don't forget to save afterwards. For example:
+6. Open your view's controller at `cliente/controladores/inicio.js`. All that's left to do, is write the function `buttonClicked`. Don't forget to save afterwards. For example:
 
         this.buttonClicked=function() {
             //lets use a Foxtrot's utility to display a message, just like alert()
