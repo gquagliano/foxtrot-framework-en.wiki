@@ -10,7 +10,7 @@ In each controller, you'll find a `this.listo` function. This functions runs whe
 
 ### Calling a function after an event
 
-1. Place a button ![](img/iconos/boton.jpg)
+1. Place a button ![](img/iconos/boton.png).
 
 2. Double-click the button to write some text.
 
