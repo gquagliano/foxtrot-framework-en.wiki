@@ -36,4 +36,4 @@ Open http://localhost/foxtrot-framework-master/desarrollo in your browser. No co
 
 Foxtrot can host multiple apps. While on production they system would choose which app to run based on the domain name (or other custom procedure you may have written), on a development server (i.e. when you open `/desarrollo`, which means *development*) **it will run the app that has been selected in the app manager**.
 
-**Next:** [Overview of the app manager](https://github.com/gquagliano/foxtrot-framework-en/wiki/App-manager-overview)
+**Next:** [Overview of the app manager](App-manager-overview)
