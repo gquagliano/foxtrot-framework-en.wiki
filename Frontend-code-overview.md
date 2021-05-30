@@ -24,13 +24,14 @@ In each controller, you'll find a `this.listo` function. This functions run when
 
 6. Open your view's controller at `cliente/controladores/inicio.jpg`. All that's left to do, is write the function `buttonClicked`. Don't forget to save afterwards. For example:
 
-
         this.buttonClicked=function() {
             //lets use a Foxtrot's utility to display a message, just like alert()
             ui.alerta("You clicked the button!");
         };
 
     ![](img/codigo.jpg)
+
+    *Note:* The function will receive some arguments to identify the component and get more info about the event. This is specially useful when using loops, data tables and the like, because we can identify *to which element* of the data list the clicked component belonged.
 
 7. Go back to the app manager, launch the view ![](img/gestor/ejecutar.png) and click the button!
 
