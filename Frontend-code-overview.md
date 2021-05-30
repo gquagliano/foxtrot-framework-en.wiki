@@ -4,9 +4,9 @@ Your client-side code will be inside the `cliente` (*client*) folder.
 
 ![](img/directorios.jpg)
 
-For now, all you need to know is that `aplicacion.js` (*app*.js) contains the main controller for your app (most of the code inside is sample code, you don't need to write anything in your controller to make the app run), and that inside `controladores` (*controllers*) you will find a `js` file for each one of your views, containing their controllers.
+For now, all you need to know is that `aplicacion.js` (*app*.js) contains the main controller for your app (most of the code inside is sample code, you don't need to write anything in your controller to make the app run), and that inside `controladores` (*controllers*) you will find one `js` file for each one of your views, containing their controllers.
 
-In each controller, you'll find a `this.listo` function. This functions runs when the view is fully loaded. *Note:* There are several other events.
+In each controller, you'll find a `this.listo` function. This functions run when the view is fully loaded. *Note:* There are several other events.
 
 ### Calling a function after an event
 
