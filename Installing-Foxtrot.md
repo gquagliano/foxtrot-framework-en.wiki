@@ -26,6 +26,8 @@ We don't offer pre-built releases yet. But building Foxtrot only takes one click
 
 If you see the following message, it's done.
 
+![](img/ok.jpg)
+
 ### Opening the app manager
 
 Open http://localhost/foxtrot-framework-master/gestor in your browser.
