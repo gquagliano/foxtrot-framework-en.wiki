@@ -48,6 +48,8 @@
 
 - Writing custom components and modules is easy as well.
 
+- Access to specific parts of your app from the command line on your server. This can be used, for example, for a cron job.
+
 **And much, much more.**
 
 Questions and comments are welcome at [Discussions](discussions), [Issues](issues) or via email contacto@foxtrot.ar
