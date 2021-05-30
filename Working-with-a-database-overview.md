@@ -1,4 +1,4 @@
-Foxtrot features a custom ORM (Object-Relational Mapping) which in a nutshell is a mechanism to manage data using objects, without worrying about the underlying database engine.
+Foxtrot features a custom ORM (Object Relational Mapping) which in a nutshell is a mechanism to manage data using objects, without worrying about the underlying database engine.
 
 With Foxtrot ORM you can:
 
@@ -79,5 +79,65 @@ After any change in your model or your entities, run *Sync model* ![](img/gestor
     ![](img/codigo-6.jpg)
 
 3. Reload the view, enter a name, click the button and go back to the database manager (again for XAMPP, http://localhost/phpmyadmin, database `test`, table `names`) to see the data you just inserted!
+
+### Fetching and displaying data
+
+1. In the file `inicio.pub.php`, add a function `getNames`. Retreive the list of names by just calling `obtenerListado()` (*get list*) on the model.
+
+        public function getNames() {
+            //just return the list, no need to call an UI function explicitely
+            return \foxtrot::fabricarModelo('names')
+                ->obtenerListado();
+        }
+
+2. In the view controller `inicio.js`, we can call `getNames` using `this.servidor.getNames`, with a function to receive the returned value as the argument. Add this inside `listo` to fetch the list of names as soon as the view loads.
+
+        this.listo=function() {
+            this.servidor.getNames(function(list) {
+                //TODO
+            });
+        };
+
+3. Go to the editor and build a table. First, add the *Table*.
+
+    ![](img/tabla.jpg)
+
+    i. Set the properties *Nombre* to `table` and *Ocultar contenido* (*Hide contents*) to *Si* (*Yes*). The las property is what lets us turn a static table (just displaying whatever you put inside) into a dynamic table (repeating the contents for each item when we set a data source).
+
+    ![](img/propiedades-5.jpg)
+
+    ii. Add a *Table row* *inside the table*. Each element of the list will be a copy of this row.
+
+    ![](img/tabla-2.jpg)
+
+    iii. Add at least one *Table column* *inside the row*.
+
+    ![](img/tabla-3.jpg)
+
+    You can set the column header with the property *Encabezado* (*Header*).
+
+    iiii. Add a *Label* inside the column and set its property *Propiedad* (*Property*) to `name`. This means that it will display the value of `name` of each element of the list.
+
+    ![](img/tabla-4.jpg)
+
+    ![](img/propiedades-6.jpg)
+
+    *Note:* There are more complex ways to display values using expressions to concatenate values, call functions and so on, but this is the simplest way.
+
+4. Go back to the `listo` function (JS). All that's left to do is assign the `list` to the table. Just like before, we will access the table with `componentes.table` and use the `establecerDatos` (*set data*) function to set its data source.
+
+        this.listo=function() {
+            this.servidor.getNames(function(list) {
+                //TODO
+            });
+        };
+
+    *Tip:* You could move `this.servidor.getNames` to a new function so you can call it again inside `ok`, after inserting a new name!
+
+    ![](img/codigo-7.jpg]
+
+5. Reload the view and see the table populate automatically!
+
+Ok, maybe this looks like a ton of steps. But most of it was just drag and drop and setting some properties. The actual code was 6 lines long!
 
 Next: [Advanced topics overview](Advanced-topics-overview)
