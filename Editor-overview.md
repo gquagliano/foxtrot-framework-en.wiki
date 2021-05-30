@@ -55,7 +55,7 @@ You can *double click* the components that contain text (a text block, a button 
 
     ![](img/zonas.jpg)
 
-- You can right-click a component to select any of its ancestors. Or you can hold `ctrl` and click a component to select its parent (you can do this multiple times).
+- You can right-click a component to select any of its ancestors. Or you can hold `CTRL` and click a component to select its parent (you can do this multiple times).
 
     ![](img/menu.jpg)
 
