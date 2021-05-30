@@ -14,6 +14,6 @@ There's **no command line**. Just download, one click, and you're ready to go. T
 
 For the time being, the editor features the ability to **access data**, **run JS expressions**, place **flow control components** and **call frontend *or backend* functions**. Eventually it may have a visual programming language like Scratch, with the ability to call code for more complex stuff, and the manager may become a VSCode extension.
 
-Next: Installing Foxtrot
-
 Thank you!
+
+**Next:** [Installing Foxtrot](Installing-Foxtrot)
