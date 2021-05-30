@@ -1,9 +1,66 @@
-When you open http://localhost/foxtrot-framework-master/gestor (*gestor* meaning *manager*), you will see a toolbar on the top with several tools and assistants, a the list of views (*Vistas*).
+When you open http://localhost/foxtrot-framework-master/gestor (*gestor* meaning *manager*), you will see a toolbar on the top with several options, a the list of views (*Vistas*) below.
 
-To launch the current app, you just have to open http://localhost/foxtrot-framework-master/desarrollo. But, you can also click on the *Play* button to launch one specific view.
+### Toolbar items
 
-To launch the editor, click on the name of a view, or on the *Edit* icon on the right of it.
+- **Aplicación** Use the dropdown menu to select the current app.
 
-The other options are:
+- ![](img/gestor/aplicacion.png) Create a new app.
+
+  Nombre (*Name*): App name.
+
+  Dominio (*Domain*): Since Foxtrot can host multiple apps, you can (optionally) set the domain name for this app *if* you have multiple domains configured on your local server. You can leave this blank and use the *Aplicación* dropdown to select the app you want to work with.
+
+  Tema (*Theme*): Theme for the app's UI. *sistema* (*system*) is Foxtrot's default style, *en-blanco* (*blank*) is the default Bootstrap style.
+
+- ![](img/gestor/vista.png) Create a new view and it's frontend controller.  
+
+  Nombre (*Name*): Name. To place views in subdirectories, just set the full path as their name, ex. `my/view`.
+
+  Modo (*Mode*): Select between Independiente (*sandalone*) and embebible (*embeddable*). Embeddable views can be placed inside other views using the Import (*Importar*) component.
+
+  Client (*Client*): Select how will this view be run, Web (desktop or mobile, but through a web browser), Cordova (hybrid mobile) or Escritorio (*Desktop* with Electron).
+
+- ![](img/gestor/controlador.png) Create a new backend controller.
+
+  Nombre (*Name*): Name. To place controllers in subdirectories, just set the full path as their name, ex. `my/controller`.
+
+  Público (*Public*): Mark this to make the controller public. Only public controllers can have methods to be called from the UI.
+
+- ![](img/gestor/modelo.png) Create a new data model.
+
+  Nombre (*Name*): Name, usually in plural (i.e. `clients`).
+
+  Entidad (*Entity*): Name of each element to be stored (singular, i.e. `client`).
+
+  Tabla (*Table*): Only if your want the actual database table to have a different name.
+
+- ![](img/gestor/sincronizar.png) Sync models. Creates the tables on the database *and makes the required changes* after changes in your code.
+
+- ![](img/gestor/asistentes.png) Assistants or *wizards*.
+
+- ![](img/gestor/embebible.png) Builds the hybrid app and prepares the files to be copied from the `embible` folder to the Cordova app. It can also configure, build and launch the Cordova app if the web server allows it (may require extra configuration).
+
+- ![](img/gestor/produccion.png) Build the web app and prepares the files to be uploaded from the `produccion` folder to the production server.
+
+### View list
+
+Each view has the following options:
+
+- ![](img/gestor/ejecutar.png) Launch the view (not available for embeddable views). If it's a Cordova view, it will emulate Cordova in the browser.
+
+- ![](img/gestor/editar.png) Launch the editor.
+
+- ![](img/gestor/renombrar.png) Rename.
+
+- ![](img/gestor/copiar.png) Duplicate.
+
+- ![](img/gestor/eliminar.png) Remove. **Warning:** This action cannot be undone, nor the deleted files go to the recycle bin.
+
+To launch the current app, you just have to open http://localhost/foxtrot-framework-master/desarrollo or you can click a *play* button to launch a specific view. Note that Cordova views will *only* run from the *Launch view* option (the *play* button).
+
+### Future (planned) features
+
+- Backend controller and model lists and management options (rename, remove, etc.).
+- Improvements and fixes to the assistants.
 
 **Next:** [Editor overview](Editor-overview)
