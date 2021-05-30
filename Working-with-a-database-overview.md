@@ -134,7 +134,7 @@ After any change in your model or your entities, run *Sync model* ![](img/gestor
 
     *Tip:* You could move `this.servidor.getNames` to a new function so you can call it again inside `ok`, after inserting a new name!
 
-    ![](img/codigo-7.jpg]
+    ![](img/codigo-7.jpg)
 
 5. Reload the view and see the table populate automatically!
 
