@@ -6,4 +6,4 @@ To launch the editor, click on the name of a view, or on the *Edit* icon on the 
 
 The other options are:
 
-**Next:** Editor overview
+**Next:** [Editor overview](Editor-overview)
