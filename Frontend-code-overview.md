@@ -32,6 +32,6 @@ In each controller, you'll find a `this.listo` function. This functions runs whe
 
   ![](img/codigo.jpg)
 
-7. Go back to the app manager, launch the view ![](img/gestor/ejecutar.jpg) and click the button!
+7. Go back to the app manager, launch the view ![](img/gestor/ejecutar.png) and click the button!
 
 **Next:** [UI and backend code integration overview](UI-and-backend-code-integration-overview)
