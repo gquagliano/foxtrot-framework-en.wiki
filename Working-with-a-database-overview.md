@@ -102,7 +102,7 @@ After any change in your model or your entities, run *Sync model* ![](img/gestor
 
     ![](img/tabla.jpg)
 
-    i. Set the properties *Nombre* to `table` and *Ocultar contenido* (*Hide contents*) to *Si* (*Yes*). The las property is what lets us turn a static table (just displaying whatever you put inside) into a dynamic table (repeating the contents for each item when we set a data source).
+    i. Set the properties *Nombre* to `table` and *Ocultar contenido* (*Hide contents*) to *Si* (*Yes*). The last property is what lets us turn a static table (just displaying whatever you put inside) into a dynamic table (repeating the contents for each item when we set a data source).
 
     ![](img/propiedades-5.jpg)
 
