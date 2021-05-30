@@ -24,10 +24,11 @@ In each controller, you'll find a `this.listo` function. This functions runs whe
 
 6. Open your view's controller at `cliente/controladores/inicio.jpg`. All that's left to do, is write the function `buttonClicked`. Don't forget to save afterwards. For example:
 
-    this.buttonClicked=function() {
-        //lets use a Foxtrot's utility to display a message, just like alert()
-        ui.alerta("You clicked the button!");
-    };
+
+        this.buttonClicked=function() {
+            //lets use a Foxtrot's utility to display a message, just like alert()
+            ui.alerta("You clicked the button!");
+        };
 
   ![](img/codigo.jpg)
 
