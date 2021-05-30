@@ -1,4 +1,4 @@
-When you open http://localhost/foxtrot-framework-master/gestor (*gestor* meaning *manager*), you will see a toolbar on the top with several options, a the list of views (*Vistas*) below.
+When you open http://localhost/foxtrot-framework-master/gestor (*gestor* meaning *manager*), you will see a toolbar on the top an the list of views (*Vistas*) below.
 
 ### Toolbar items
 
