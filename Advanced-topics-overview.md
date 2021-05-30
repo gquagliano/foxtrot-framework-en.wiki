@@ -34,6 +34,8 @@
 
 - Writing custom components and modules is easy as well.
 
+- You can use the app controller (`aplicacion.js`) to place global or common functions and variables, and access them from any view or view controller.
+
 **Backend:**
 
 - Communicate between public controllers, private controllers, modules, and the backend part of some components.
@@ -49,6 +51,8 @@
 - Writing custom components and modules is easy as well.
 
 - Access to specific parts of your app from the command line on your server. This can be used, for example, for a cron job.
+
+- You can use the app controllers (`aplicacion.php` and `aplicacion.pub.php`) to place global or common functions and variables, and access them from any view, view controller or backend controller.
 
 **And much, much more.**
 
