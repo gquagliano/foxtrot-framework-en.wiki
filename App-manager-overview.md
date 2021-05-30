@@ -1,6 +1,6 @@
 When you open http://localhost/foxtrot-framework-master/gestor (*gestor* meaning *manager*), you will see a toolbar on the top with several options, a the list of views (*Vistas*) below.
 
-Toolbar items:
+### Toolbar items
 
 - **Aplicación** Use the dropdown menu to select the current app.
 
@@ -42,7 +42,7 @@ Toolbar items:
 
 - ![](img/gestor/produccion.png) Build the web app and prepares the files to be uploaded from the `produccion` folder to the production server.
 
-**View list:**
+### View list
 
 Each view has the following options:
 
