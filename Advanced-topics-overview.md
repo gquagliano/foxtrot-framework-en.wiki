@@ -58,4 +58,12 @@
 
 **And much, much more.**
 
-### Questions and comments are welcome at [Discussions](discussions), [Issues](issues) or via email contacto@foxtrot.ar
+## What's next
+
+Time to explore Foxtrot! We will produce more content soon.
+
+**Questions and comments are welcome** in the main repo *only* (see below) or via email at contacto@foxtrot.ar
+
+- **[Discussions](https://github.com/gquagliano/foxtrot-framework/discussions)**
+- **[Issues](https://github.com/gquagliano/foxtrot-framework/issues)**
+
