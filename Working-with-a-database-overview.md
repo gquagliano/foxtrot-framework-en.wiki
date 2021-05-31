@@ -13,9 +13,11 @@ With Foxtrot ORM you can:
 
 1. Go to the app manager and click *New model* ![](img/gestor/modelo.png).
 
-2. Set *Nombre* (*[Model] Name*) to `names` (plural form) and *Entidad* (*Entity*) to `name` (singular form) to continue our previous example.
+2. Set `Nombre` (*[Model] Name*) to `names` (plural form) and `Entidad` (*Entity*) to `name` (singular form), to continue with our previous example.
 
-3. The files `names.php` and `name.php` should've been created inside the folder `servidor/modelo`.
+3. The files `/servidor/modelo/names.php` and `/servidor/modelo/name.php` should've been created.
+
+    *Note:* You can organize models in subdirectories by setting the path as their names (for example `people/clients`).
 
     *Note:* Creating a model is not actually required. You could have just the entity class (`name`) and Foxtrot would create the model automatically. But this is something that cannot be done from the app manager yet.
 
