@@ -37,17 +37,19 @@ With Foxtrot ORM you can:
          */
         public $name;
 
-    *tipo* means *type*  
-    *cadena(100)* means *string* (up to 100 bytes)  
-    *indice* means *index*, to create an index on this column
+    `@tipo` means *type*  
+    `cadena(100)` means *string* (up to 100 bytes)  
+    `indice` means *index*, to create an index on this column
 
     ![](img/codigo-4.jpg)
 
-7. Open `config.php` and set the database's password. If you just installed XAMPP, go to http://localhost/phpmyadmin/. Most likely, the username is `root` without password and there's a `test` database already.
+    *Note:* You don't have to set the `id` field. Other automatic fields are `e` (logical deletion; `e`=`1` means it's been deleted), `fecha_alta` (*date created*), `fecha_actualizacion` (*date updated*) and `fecha_baja` (*date deleted*), all three of them in [Epoch time](https://en.wikipedia.org/wiki/Unix_time).
+
+7. Open `/config.php` and set the database's password. If you just installed XAMPP, go to http://localhost/phpmyadmin/. Most likely, the username is `root` without password and there's a `test` database already.
 
     ![](img/codigo-5.jpg)
 
-6. Go to the app manager, click *Sync model* ![](img/gestor/sincronizar.png) and then *Aceptar* (*OK*).
+6. Go to the app manager, click *Sync model* ![](img/gestor/sincronizar.png) and then `Aceptar` (*OK*).
 
     ![](img/phpmyadmin.jpg)
 
