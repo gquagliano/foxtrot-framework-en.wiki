@@ -6,9 +6,9 @@ To place a new component, just grab it from the toolbox and drop it on the view.
 
 Selecting a component, you will see the property list on the toolbox on the right. The properties let you configure the component's name, its behaviour, many styles, data access and events.
 
-*Many properties depend on the viewport size* (the dropdown on the top right). This means that the property can have different values depending on the screen size. Most styles (color, background, etc.) work this way as well as many other configurations such as the size of the *Column* (*Columna*) component. The values are inherited from the smaller size up. Note that *Global* and *extra pequeño* (*extra-small*) *actually share the same values*.
+*Many properties depend on the viewport size* (the dropdown on the top right). This means that **properties can have different values depending on the screen size**. Most styles (color, background, etc.) work this way as well as many other configurations such as the size of the *Column* (*Columna*) component. The values are inherited from the smaller size up. Note that *Global* and *extra pequeño* (*extra-small*) *actually share the same values*.
 
-You can *double click* the components that contain text (a text block, a button or a switch field) to start editing. Press `ESC` to finish.
+You can *double click* components that contain text (a text block, a button or a switch field) to edit the text. Press `ESC` to finish.
 
 ![](img/texto.jpg)
 
