@@ -22,7 +22,7 @@ There are several ways in which your UI or your JavaScript code can interact wit
 
 Right now, there's not much we can do here, so lets move to the next part.
 
-### Call a JS function from the backend
+## Calling a JS function from the backend
 
 1. Use `$this->cliente` to call a JS function. *Note:* The return value of the function will also be automatically sent to the UI if you called the method manually.
 
