@@ -61,11 +61,13 @@ After any change in your model or your entities, run *Sync model* ![](img/gestor
 
 ### Accessing the model and inserting data
 
-1. Continuing with [our app](Frontend-code-overview), go to the `saveName` function in `index.pub.php`. Lets ask Foxtrot for an instance of our model `names` and save the data we got from the UI.
+1. Continuing with [our app](Frontend-code-overview), go to the `saveName` function in `/servidor/controladores/index.pub.php`. Lets ask Foxtrot for an instance of our model `names` and then save the data we got from the UI.
 
         \foxtrot::fabricarModelo('names')  //create model 'names'
-            ->establecerValores($data)     //set values from $data
+            ->establecerValores($data)     //set values from $data (it will take only the valid properties and treat them as insecure automatically)
             ->guardar();                   //save
+
+    *Note:* You can control which fields can the user set from the UI. [Read more](https://github.com/gquagliano/foxtrot-framework/wiki/Modelo-de-datos-y-ORM) (in spanish).
 
 2. Add a JS function `ok` to display a message and clear the field's value.
 
@@ -76,7 +78,7 @@ After any change in your model or your entities, run *Sync model* ![](img/gestor
         this.ok=function() {
             ui.alerta("Name saved!");
             //clear the field value
-            //note: there are also methods to clean the whole UI or all the fields inside a form
+            //note: there are also methods to clean the whole UI, or all the fields inside a form
             componentes.name.valor("");
         };
 
@@ -86,15 +88,15 @@ After any change in your model or your entities, run *Sync model* ![](img/gestor
 
 ### Fetching and displaying data
 
-1. In the file `inicio.pub.php`, add a function `getNames`. Retreive the list of names by just calling `obtenerListado()` (*get list*) on the model.
+1. In the file `/servidor/controladores/inicio.pub.php`, add a function `getNames`. Retrieve the list of names by just calling `obtenerListado()` (*get list*) on the model.
 
         public function getNames() {
-            //just return the list, no need to call an UI function explicitely
+            //just return the list, no need to call an UI function explicitly
             return \foxtrot::fabricarModelo('names')
                 ->obtenerListado();
         }
 
-2. In the view controller `inicio.js`, we can call `getNames` using `this.servidor.getNames`, with a function to receive the returned value as the argument. Add this inside `listo` to fetch the list of names as soon as the view loads.
+2. In the view controller (`cliente/controladores/inicio.js`), we can call `getNames` using `this.servidor.getNames()`, with a function to receive the `return`ed value as the argument. Add this inside `listo` to fetch the list of names as soon as the view loads.
 
         this.listo=function() {
             this.servidor.getNames(function(list) {
@@ -102,31 +104,31 @@ After any change in your model or your entities, run *Sync model* ![](img/gestor
             });
         };
 
-3. Go to the editor and build a table. First, add the *Table*.
+3. Go to the editor and build a table. First, add a *Table* component.
 
     ![](img/tabla.jpg)
 
-    i. Set the properties *Nombre* to `table` and *Ocultar contenido* (*Hide contents*) to *Si* (*Yes*). The last property is what lets us turn a static table (just displaying whatever you put inside) into a dynamic table (repeating the contents for each item when we set a data source).
+    i. Set the properties `Nombre` (*Name*) to `table` and `Ocultar contenido` (*Hide contents*) to `Si` (*Yes*). The last property is what lets us turn a static table (just displaying whatever you put inside) into a dynamic table (repeating the contents for each item after we set a data source).
 
     ![](img/propiedades-5.jpg)
 
-    ii. Add a *Table row* *inside the table*. Each element of the list will be a copy of this row.
+    ii. Add a *Table row* component *inside the table*. Each element of the list will be *a copy* of this row.
 
     ![](img/tabla-2.jpg)
 
-    iii. Add at least one *Table column* *inside the row*.
+    iii. Add at least one *Table column* component *inside the row*.
 
     ![](img/tabla-3.jpg)
 
-    You can set the column header with the property *Encabezado* (*Header*).
+    You can set the column header with the property `Encabezado` (*Header*).
 
-    iiii. Add a *Label* inside the column and set its property *Propiedad* (*Property*) to `name`. This means that it will display the value of `name` of each element of the list.
+    iiii. Add a *Label* component (note it's not the same as a regular text component) inside the column and set its property `Propiedad` (meaning *Property*) to `name`. This means that it will display the value of `name` *of each element* of the list.
 
     ![](img/tabla-4.jpg)
 
     ![](img/propiedades-6.jpg)
 
-    *Note:* There are more complex ways to display values using expressions to concatenate values, call functions and so on, but this is the simplest way.
+    *Note:* There are more complex ways to display values using expressions (enclosed between `{` and `}`) to concatenate values, call functions and so on, but this is the simplest way. [Read more](https://github.com/gquagliano/foxtrot-framework/wiki/Expresiones) (in spanish).
 
 4. Go back to the `listo` function (JS). All that's left to do is assign the `list` to the table. Just like before, we will access the table with `componentes.table` and use the `establecerDatos` (*set data*) function to set its data source.
 
@@ -136,7 +138,7 @@ After any change in your model or your entities, run *Sync model* ![](img/gestor
             });
         };
 
-    *Tip:* You could move `this.servidor.getNames` to a new function so you can call it again inside `ok`, after inserting a new name!
+    *Tip:* You could move `this.servidor.getNames` to a new function so you can call it again inside `ok`, to refresh the tbale after inserting a new item!
 
     ![](img/codigo-7.jpg)
 
