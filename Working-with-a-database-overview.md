@@ -122,9 +122,7 @@ After any change in your model or your entities, run *Sync model* ![](img/gestor
 
     You can set the column header with the property `Encabezado` (*Header*).
 
-    iiii. Add a *Label* component (note it's not the same as a regular text component) inside the column and set its property `Propiedad` (meaning *Property*) to `name`. This means that it will display the value of `name` *of each element* of the list.
-
-    ![](img/tabla-4.jpg)
+    iiii. Add a *Label* ![](img/iconos/etiqueta.png) component (note it's not the same as a regular text component) inside the column and set its property `Propiedad` (meaning *Property*) to `name`. This means that it will display the value of `name` *of each element* of the list.
 
     ![](img/propiedades-6.jpg)
 
