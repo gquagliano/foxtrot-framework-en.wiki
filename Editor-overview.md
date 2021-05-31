@@ -6,7 +6,7 @@ To place a new component, just grab it from the toolbox and drop it on the view.
 
 Selecting a component, you will see the property list on the toolbox on the right. The properties let you configure the component's name, its behaviour, many styles, data access and events.
 
-*Many properties depend on the viewport size* (the dropdown on the top right). This means that **properties can have different values depending on the screen size**. Most styles (color, background, etc.) work this way as well as many other configurations such as the size of the *Column* (*Columna*) component. The values are inherited from the smaller size up. Note that *Global* and *extra pequeño* (*extra-small*) *actually share the same values*.
+*Many properties depend on the viewport size* (the dropdown on the top right). This means that **properties can have different values depending on the screen size**. Most styles (color, background, etc.) work this way as well as many other configurations such as the size of the *Column* (*Columna*) component. The values are inherited from the smaller size up. Thus note that `Global` and `Extra pequeño` (*extra-small*) *actually share the same property values*.
 
 You can *double click* components that contain text (a text block, a button or a switch field) to edit the text. Press `ESC` to finish.
 
@@ -34,7 +34,7 @@ You can *double click* components that contain text (a text block, a button or a
 - ![](img/iconos/dialogo.png) Pop-up dialog
 - ![](img/iconos/fila.png) Row (12-columns flex grid)
 - ![](img/iconos/form.png) Formulario (this is just a container, not actually required to use fields)
-- ![](img/iconos/navegacion.png) Paginator (not available yet)
+- ![](img/iconos/navegacion.png) Pagination (not available yet)
 - ![](img/iconos/pestana.png) A tab (to be placed inside a tab strip)
 - ![](img/iconos/pestanas.png) Tab strip
 - ![](img/iconos/bucle.png) Loop (repeats its contents for each element of a list)
@@ -44,7 +44,7 @@ You can *double click* components that contain text (a text block, a button or a
 - ![](img/iconos/importar.png) Import embeddable view (the import is done at run-time, and it can even listen to URL changes, so this can be used to build SPAs)
 - ![](img/iconos/contenedor-menu.png) Menu container
 - ![](img/iconos/item-menu.png) Menu item
-- ![](img/iconos/menu.png) Dropdown menu (can be placed inside a menu item to do a sub-menu, or on the view's body to make a contextual menu)
+- ![](img/iconos/menu.png) Dropdown menu (can be placed *inside a menu item* to do a sub-menu, or on the view's body to make a contextual menu)
 - ![](img/iconos/columna.png) Table column (to be placed inside a table row)
 - ![](img/iconos/fila.png) Table row (to be placed inside a table)
 - ![](img/iconos/tabla.png) Table (it *must* contain rows and columns, it can be a static table, or it can repeat its rows for each element of a list)
