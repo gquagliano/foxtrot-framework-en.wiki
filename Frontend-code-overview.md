@@ -1,6 +1,8 @@
-Your app code will be located at `[foxtrot-directory]/desarrollo/aplicaciones/[app-name]` (*desarrollo* meaning *development*, and *aplicaciones* *apps*).
+Your app's code will be located at `[foxtrot-directory]/desarrollo/aplicaciones/[app-name]` (*desarrollo* meaning *development*, and *aplicaciones*, *applications* or *apps*).
 
 Your client-side code will be inside the `/cliente` (*client*) folder.
+
+**Note:** All the paths will be relative to your app's folder from now one.
 
 ![](img/directorios.jpg)
 
