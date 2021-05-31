@@ -51,7 +51,7 @@ You can *double click* components that contain text (a text block, a button or a
 
 ### Notes and tips
 
-- You can hold a component over another for a second to reveal extra placement options. The blue zones let you place the component before or after another, while the yellow areas let you place the component before or after *its parent*.
+- You can hold a component over another for a second to reveal extra placement options. The blue zones let you place the component before or after another one, while the yellow areas let you place the component before or after *its parent*.
 
     ![](img/zonas.jpg)
 
@@ -59,7 +59,7 @@ You can *double click* components that contain text (a text block, a button or a
 
     ![](img/menu.jpg)
 
-- After you selected a component, you can use the handles not only to move them, but also to drop other components inside of it.
+- After you selected a component, you can use the handles not only to move it, but also to drop other components inside of it (it can be useful when the component doesn't have any free space where to drop new children).
 
     ![](img/asa.jpg)
 
