@@ -9,7 +9,7 @@ With Foxtrot ORM you can:
 - Work with passwords and search fields (other advanced topics like geospatial fields will be added soon). For example, set an user password as plain-text and it will take care of encryption for you. Search an user by username and plain-text password, and it will validate the passwords automatically, returning only the matching user (or none).
 - If you still need to write SQL for complex queries, you can do so as well.
 
-### Creating a model
+## Creating a model
 
 1. Go to the app manager and click *New model* ![](img/gestor/modelo.png).
 
@@ -55,11 +55,11 @@ With Foxtrot ORM you can:
 
     *Note:* The others tables that it just created are just samples from the sample app.
 
-### Updating the database
+## Updating the database
 
-After any change in your model or your entities, run *Sync model* ![](img/gestor/sincronizar.png) to update your database structure automatically.
+After modifying your models or entities, run *Sync model* ![](img/gestor/sincronizar.png) again to update your database structure automatically.
 
-### Accessing the model and inserting data
+## Accessing the model and inserting data
 
 1. Continuing with [our app](Frontend-code-overview), go to the `saveName` function in `/servidor/controladores/index.pub.php`. Lets ask Foxtrot for an instance of our model `names` and then save the data we got from the UI.
 
@@ -86,7 +86,7 @@ After any change in your model or your entities, run *Sync model* ![](img/gestor
 
 3. Reload the view, enter a name, click the button and go back to the database manager (again for XAMPP, http://localhost/phpmyadmin, database `test`, table `names`) to see the data you just inserted!
 
-### Fetching and displaying data
+## Fetching and displaying data
 
 1. In the file `/servidor/controladores/inicio.pub.php`, add a function `getNames`. Retrieve the list of names by just calling `obtenerListado()` (*get list*) on the model.
 
@@ -136,7 +136,7 @@ After any change in your model or your entities, run *Sync model* ![](img/gestor
             });
         };
 
-    *Tip:* You could move `this.servidor.getNames` to a new function so you can call it again inside `ok`, to refresh the tbale after inserting a new item!
+    *Tip:* You could move `this.servidor.getNames` to a new function so you can call it again inside `ok`, to refresh the table after inserting a new item!
 
     ![](img/codigo-7.jpg)
 
@@ -144,4 +144,8 @@ After any change in your model or your entities, run *Sync model* ![](img/gestor
 
 Ok, maybe this looks like a ton of steps. But most of it was just drag and drop and setting some properties. The actual code was 6 lines long!
 
-**Next:** [Advanced topics overview](Advanced-topics-overview)
+Of course, a table *is not required* to display the data. You could retrieve the data from the backend controller and display it using any other component(s).
+
+## Next
+
+[Advanced topics overview](Advanced-topics-overview)
