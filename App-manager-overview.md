@@ -1,4 +1,4 @@
-When you open http://localhost/foxtrot-framework-master/gestor (*gestor* meaning *manager*), you will see a toolbar on the top an the list of views (*Vistas*) below.
+When you open http://localhost/foxtrot-framework-master/gestor (`gestor` meaning *manager*), you will see a toolbar on the top an the list of views (*Vistas*) below.
 
 ### Toolbar items
 
@@ -12,7 +12,7 @@ When you open http://localhost/foxtrot-framework-master/gestor (*gestor* meaning
 
   Tema (*Theme*): Theme for the app's UI. *sistema* (*system*) is Foxtrot's default style, *en-blanco* (*blank*) is the default Bootstrap style.
 
-- ![](img/gestor/vista.png) Create a new view and it's frontend controller.  
+- ![](img/gestor/vista.png) Create a new view and its frontend controller.  
 
   Nombre (*Name*): Name. To place views in subdirectories, just set the full path as their name, ex. `my/view`.
 
@@ -34,13 +34,13 @@ When you open http://localhost/foxtrot-framework-master/gestor (*gestor* meaning
 
   Tabla (*Table*): Only if your want the actual database table to have a different name.
 
-- ![](img/gestor/sincronizar.png) Sync models. Creates the tables on the database *and makes the required changes* after changes in your code.
+- ![](img/gestor/sincronizar.png) Sync models. Creates the tables on the database, and later *updates the tables* after changes in your code.
 
 - ![](img/gestor/asistentes.png) Assistants or *wizards*.
 
-- ![](img/gestor/embebible.png) Builds the hybrid app and prepares the files to be copied from the `embible` folder to the Cordova app. It can also configure, build and launch the Cordova app if the web server allows it (may require extra configuration).
+- ![](img/gestor/embebible.png) Build the hybrid app. Prepares the files to be copied from the `/embible` folder to the Cordova app. It can also configure, build and launch the Cordova app if the local server allows it (may require extra configuration).
 
-- ![](img/gestor/produccion.png) Build the web app and prepares the files to be uploaded from the `produccion` folder to the production server.
+- ![](img/gestor/produccion.png) Build the web app. Prepares the files to be uploaded from the `/produccion` folder to the server.
 
 ### View list
 
@@ -56,7 +56,7 @@ Each view has the following options:
 
 - ![](img/gestor/eliminar.png) Remove. **Warning:** This action cannot be undone, nor the deleted files go to the recycle bin.
 
-To launch the current app, you just have to open http://localhost/foxtrot-framework-master/desarrollo or you can click a *play* button to launch a specific view. Note that Cordova views will *only* run from the *Launch view* option (the *play* button).
+To launch the current app, you just have to open http://localhost/foxtrot-framework-master/desarrollo in your browser, or you can click the *play* button to launch a specific view. Note that Cordova views will *only* run from the *Launch view* option (the *play* button).
 
 ### Future (planned) features
 
