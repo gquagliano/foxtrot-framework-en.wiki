@@ -10,7 +10,7 @@ For now, all you need to know is that `/cliente/aplicacion.js` (*app*.js) contai
 
 In each controller, you'll find a `this.listo` function. This functions run when the view is fully loaded. *Note:* There are several other functions that get called after events, if they exist, eliminating the need to explicitly listening for them (just implement the function with the given name).
 
-### Calling a function after an event
+## Calling a function after an event
 
 1. Place a button ![](img/iconos/boton.png).
 
@@ -37,7 +37,7 @@ In each controller, you'll find a `this.listo` function. This functions run when
 
 7. Go back to the app manager, launch the view ![](img/gestor/ejecutar.png) and click the button!
 
-### Accessing components from code
+## Accessing components from code
 
 1. Select the component and set the property `Nombre` (*Name*).
 
@@ -47,6 +47,8 @@ In each controller, you'll find a `this.listo` function. This functions run when
 
     For instance, if you have a text field named `myField`, you could set its value programmatically with: `componentes.myField.valor("the value");`.
 
-**See also:** [Creating a data table](Working-with-a-database-overview#fetching-and-displaying-data)
+## Next
 
-**Next:** [UI and backend code integration overview](UI-and-backend-code-integration-overview)
+[UI and backend code integration overview](UI-and-backend-code-integration-overview)
+
+**See also:** [Creating a data table](Working-with-a-database-overview#fetching-and-displaying-data)
