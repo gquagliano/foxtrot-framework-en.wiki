@@ -16,6 +16,15 @@ Welcome to the Foxtrot English Wiki!
 
 https://github.com/gquagliano/foxtrot-framework/wiki
 
-### Sample app
+## Sample app
 
-You can download the results of what we saw on the overview: [ejemplo.zip](ejemplo.zip) (extract the folder inside `desarrollo/aplicaciones`).
+When you download [the full source code](https://github.com/gquagliano/foxtrot-framework/archive/refs/heads/master.zip), it comes with a sample blank app.
+
+You can download the app with everything of what we did on the overview here: [ejemplo.zip](ejemplo.zip) (extract the folder inside `desarrollo/aplicaciones`).
+
+## Questions and comments
+
+Don't hesitate to get in touch with use at contacto@foxtrot.ar, or, go to [the main repo](https://github.com/gquagliano/foxtrot-framework) if you want to start a discussion or notify a problem.
+
+- **[Discussions](https://github.com/gquagliano/foxtrot-framework/discussions)**
+- **[Issues](https://github.com/gquagliano/foxtrot-framework/issues)**
