@@ -21,7 +21,7 @@ You can *double click* components that contain text (a text block, a button or a
 
 ![](img/texto.jpg)
 
-### Components
+## Components
 
 - ![](img/iconos/boton.png) Link or button
 - ![](img/iconos/espaciador.png) Spacer
@@ -58,7 +58,7 @@ You can *double click* components that contain text (a text block, a button or a
 - ![](img/iconos/fila.png) Table row (to be placed *inside a table*)
 - ![](img/iconos/tabla.png) Table (it *must* contain rows and columns; it can be a static table, or it can repeat its rows for each element of a list)
 
-### Notes and tips
+## Notes and tips
 
 - You can hold a component over another for a second to reveal extra placement options. The blue zones let you place the component before or after another one, while the yellow areas let you place the component before or after *its parent*.
 
@@ -76,11 +76,13 @@ You can *double click* components that contain text (a text block, a button or a
 
 - The undo/redo options aren't enabled yet.
  
-### Future (planned)
+## Future (planned) features
 
 - Implement disabled components.
 - Undo and redo options.
 - Preview (run without saving).
 - Format toolbar when editing text.
 
-**Next:** [Frontend code overview](Frontend-code-overview)
+## Next
+
+[Frontend code overview](Frontend-code-overview)
