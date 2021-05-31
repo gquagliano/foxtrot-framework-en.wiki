@@ -6,7 +6,7 @@ There are several ways in which your UI or your JavaScript code can interact wit
 - Call a JS function from PHP (just do `$this->cliente->js_function_name()`, `cliente` meaning *client*)
 - Variations of the former, like calling a PHP method in the main app controller, submitting the form manually from JS with extra parameters, etc., as well as making regular AJAX requests to other non-Foxtrot APIs (using the `servidor` or `ajax` global objects).
 
-### Call a backend method from the UI
+## Calling a backend method from the UI
 
 1. Select the button we created [on the previous page](Frontend-code-overview) and change *the dropdown* of the property `Click` to `servidor:` (*server:*). Don't forget to save ![](img/gestor/guardar.png).
 
@@ -44,7 +44,7 @@ Right now, there's not much we can do here, so lets move to the next part.
 
     *Note:* It may happen too fast on localhost. What's happening is that the UI is calling `buttonClicked` on the server, and then the server is calling `sayHi` on the client, which in turn displays the message.
 
-### Submit fields values
+## Submit fields values
 
 1. Go to the editor and place a text field ![](img/iconos/campo.png).
 
@@ -83,4 +83,6 @@ Right now, there's not much we can do here, so lets move to the next part.
 
     *Note:* It may happen too fast on localhost. What's happening is that the UI is sending the data to `saveName` on the server, and then the server is calling `sayHi('your name')` on the client, which in turn displays the message.
 
-**Next:** [Working with a database overview](Working-with-a-database-overview)
+## Next
+
+[Working with a database overview](Working-with-a-database-overview)
