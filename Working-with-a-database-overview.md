@@ -21,9 +21,9 @@ With Foxtrot ORM you can:
 
     *Note:* Creating a model is not actually required. You could have just the entity class (`name`) and Foxtrot would create the model automatically. But this is something that cannot be done from the app manager yet.
 
-    *Note:* The other files inside `servidor/modelo` are just samples from the sample app. You can check out all the main options of the ORM using these files and `controladores/api/pruebas.pub.php`. Read `README.md` (in spanish) for more info.
+    *Note:* The other files inside `/servidor/modelo` are just samples from the sample app. You can check out all the main options of the ORM using these files and `/controladores/api/pruebas.pub.php`. Read `README.md` (in spanish) for more info.
 
-    Open `name.php`.
+    Open `/servidor/modelo/name.php`.
 
 4. Add some `public` properties to the class. Each one will be a field of the table.
 
