@@ -146,4 +146,4 @@ After any change in your model or your entities, run *Sync model* ![](img/gestor
 
 Ok, maybe this looks like a ton of steps. But most of it was just drag and drop and setting some properties. The actual code was 6 lines long!
 
-Next: [Advanced topics overview](Advanced-topics-overview)
+**Next:** [Advanced topics overview](Advanced-topics-overview)
