@@ -16,7 +16,7 @@ There are several ways in which your UI or your JavaScript code can interact wit
 
 4. Open your new controller, located at `/servidor/controladores/inicio.pub.php` and add the `buttonClicked` method.
 
-    *Note:* All the `public` methods inside a `.pub.php` file can be called from the UI (other security checks apply, like the folder where its located and the `namespace`). Use non-public controllers to place private or *public-at-the-server-but-hidden-from-the-ui* methods.
+    *Note:* All the `public` methods inside a `.pub.php` file can be called from the UI (other security checks apply, like the folder where it's located and the `namespace`). Use non-public controllers to place private or *public-at-the-server-but-hidden-from-the-ui* methods.
 
     *Note:* The other files inside `/servidor/controladores` are just samples from the sample app. See `README.md` (in spanish) for more info.
 
