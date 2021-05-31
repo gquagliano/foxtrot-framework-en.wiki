@@ -4,9 +4,18 @@ You can launch the editor from the app manager by creating a new view (![](img/g
 
 To place a new component, just grab it from the toolbox and drop it on the view. You can place it on the body or inside any other component that allows children.
 
-Selecting a component, you will see the property list on the toolbox on the right. The properties let you configure the component's name, its behaviour, many styles, data access and events.
+Click on a component to select it. After selecting a component, you will see the property list on the toolbox on the right. The properties let you configure the component's name, its behavior, many styles, data access and events.
 
-*Many properties depend on the viewport size* (the dropdown on the top right). This means that **properties can have different values depending on the screen size**. Most styles (color, background, etc.) work this way as well as many other configurations such as the size of the *Column* (*Columna*) component. The values are inherited from the smaller size up. Thus note that `Global` and `Extra pequeño` (*extra-small*) *actually share the same property values*.
+*Many properties depend on the viewport size* (the dropdown on the top right). This means that **properties can have different values depending on the screen size**. Most styles (color, background, etc.) work this way as well as many other configurations such as the size of the `Columna` (*Column*) component.
+
+The values are inherited from the smaller size up. Thus note that `Global` and `Extra pequeño` (*Extra-small*) *actually share the same property values*. For instance, if you set a column to be `12` units wide *on either* `Global` *or* `Extra pequeño`, then move to `Medio` (*Medium*) and set it to `6`, the results will be:
+
+- `12` on extra-small
+- `12` on `Pequeño` (*Small*)
+- `6` on medium
+- `6` on `Grande` (*Large*)
+- `6` on `Extra grande` (*Extra-large*)
+- And global, which is like *the default*, will always be the last available value, `6` in this case
 
 You can *double click* components that contain text (a text block, a button or a switch field) to edit the text. Press `ESC` to finish.
 
