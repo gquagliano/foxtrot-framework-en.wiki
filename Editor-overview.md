@@ -15,7 +15,7 @@ The values are inherited from the smaller size up. Thus note that `Global` and `
 - `6` on `Medio`
 - `6` on `Grande` (*Large*)
 - `6` on `Extra grande` (*Extra-large*)
-- And `Global`, which is like *the default*, will always be the last available value, `6` in this case
+- And `Global`, which is not an actual screen size but more like *the default*, will display the same value as `Extra pequeño` (`12`), but its effective style will be the last available value, `6` in this case
 
 You can *double click* components that contain text (a text block, a button or a switch field) to edit the text. Press `ESC` to finish.
 
