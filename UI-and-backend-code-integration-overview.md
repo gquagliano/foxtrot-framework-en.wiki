@@ -20,7 +20,7 @@ There are several ways in which your UI or your JavaScript code can interact wit
 
     *Note:* The other files inside `/servidor/controladores` are just samples from the sample app. See `README.md` (in spanish) for more info.
 
-Right now, there's not much we can do here, so lets move to the next part.
+Right now, there's not much we could do here to see it working, so lets move no to the next part.
 
 ## Calling a JS function from the backend
 
