@@ -4,10 +4,11 @@ With Foxtrot ORM you can:
 
 - Create the models (repositories, like *contacts*) and entities (objects, like *contact* or *person*) using PHP classes.
 - Configure the entities fields (for example, *name*, *phone*, *address*, etc.) using properties and comments in natural language, no SQL required, including indexes, relationships and more.
-- Create relations between models (like *person* -> *city* or *person* -> *addresses*). The foreign data can be managed automatically from the main entity (for example, you can create the person with the list of addresses assigned to it, and such addresses can be created in the foreign table automatically).
+- Create relations between models (like *person* -> *city* or *person* -> *addresses*).
+- Using relational models, manage the foreing tables automatically. For example, you can create the person with the list of addresses assigned to it, and such addresses would be created, updated or even removed in the *addresses* table automatically.
 - Build queries, and create, update or delete elements using PHP code, no SQL required.
 - Work with passwords and search fields (other advanced topics like geospatial fields will be added soon). For example, set an user password as plain-text and it will take care of encryption for you. Search an user by username and plain-text password, and it will validate the passwords automatically, returning only the matching user (or none).
-- If you still need to write SQL for complex queries, you can do so as well.
+- If you still need to write SQL for complex queries, or because you feel more comfortable writing SQL or you need to work with a non-Foxtrot database, you can do so as well.
 
 ## Creating a model
 
