@@ -6,16 +6,16 @@ To place a new component, just grab it from the toolbox and drop it on the view.
 
 Click on a component to select it. After selecting a component, you will see the property list on the toolbox on the right. The properties let you configure the component's name, its behavior, many styles, data access and events.
 
-*Many properties depend on the viewport size* (the dropdown on the top right). This means that **properties can have different values depending on the screen size**. Most styles (color, background, etc.) work this way as well as many other configurations such as the size of the `Columna` (*Column*) component.
+*Many properties depend on the viewport size* (the dropdown on the top right). This means that **properties can have different values depending on the screen size**. Most styles (color, background, etc.) work this way as well as many other configurations such as the size of the *Column* ![](img/iconos/columna.png) component.
 
-The values are inherited from the smaller size up. Thus note that `Global` and `Extra pequeño` (*Extra-small*) *actually share the same property values*. For instance, if you set a column to be `12` units wide *on either* `Global` *or* `Extra pequeño`, then move to `Medio` (*Medium*) and set it to `6`, the results will be:
+The values are inherited from the smaller size up. Note that `Global` and `Extra pequeño` (*Extra-small*) *actually share the same property values*. For instance, if you set a column to be `12` units wide *on either* `Global` *or* `Extra pequeño`, then move to `Medio` (*Medium*) and set it to `6`, the results will be:
 
 - `12` on `Extra pequeño`
 - `12` on `Pequeño` (*Small*)
 - `6` on `Medio`
 - `6` on `Grande` (*Large*)
 - `6` on `Extra grande` (*Extra-large*)
-- And `Global`, which is not an actual screen size but more like *the default*, will display the same value as `Extra pequeño` (`12`), but its effective style will be the last available value, `6` in this case
+- And `Global`, which is not an actual screen size but more like *the default*, will display the same value as `Extra pequeño` (`12`), but its effective style will be the one corresponding to the current screen size (most likely `6` if you're using a large screen device and the window is maximized).
 
 You can *double click* components that contain text (a text block, a button or a switch field) to edit the text. Press `ESC` to finish.
 
