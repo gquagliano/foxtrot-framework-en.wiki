@@ -24,7 +24,11 @@ Right now, there's not much we could do here to see it working, so lets move on 
 
 ## Calling a JS function from the backend
 
-1. Use `$this->cliente` to call a JS function. *Note:* The return value of the function will also be automatically sent to the UI if you called the method manually.
+1. Use `$this->cliente` to call a JS function.
+
+    *Note:* The return value of the function would also be automatically sent to the UI if you called the method manually.
+
+    *Note:* The call to a JS function will terminate the execution. Usually, it should be the last statement of the function.
 
         public function buttonClicked() {
             $this->cliente->sayHi();
