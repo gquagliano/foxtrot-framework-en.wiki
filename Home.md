@@ -20,7 +20,7 @@ https://github.com/gquagliano/foxtrot-framework/wiki
 
 When you download [the full source code](https://github.com/gquagliano/foxtrot-framework/archive/refs/heads/master.zip), it comes with a sample blank app.
 
-You can download the app with everything of what we did on the overview here: [ejemplo.zip](ejemplo.zip) (extract the folder inside `desarrollo/aplicaciones`).
+You can download the app with everything we did on the overview here: [ejemplo.zip](ejemplo.zip) (extract the folder inside `/desarrollo/aplicaciones`).
 
 ## Questions and comments
 
