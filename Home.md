@@ -24,7 +24,7 @@ You can download the app with everything we did on the overview here: [ejemplo.z
 
 ## Questions and comments
 
-Don't hesitate to get in touch with use at contacto@foxtrot.ar, or, go to [the main repo](https://github.com/gquagliano/foxtrot-framework) if you want to start a discussion or notify a problem.
+Don't hesitate to get in touch with us at contacto@foxtrot.ar, or go to [the main repo](https://github.com/gquagliano/foxtrot-framework) if you want to start a discussion or notify a problem.
 
 - **[Discussions](https://github.com/gquagliano/foxtrot-framework/discussions)**
 - **[Issues](https://github.com/gquagliano/foxtrot-framework/issues)**
