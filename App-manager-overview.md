@@ -16,7 +16,7 @@ When you open http://localhost/foxtrot-framework-master/gestor (`gestor` meaning
 
   `Nombre` (*Name*): Name of the view. To place views in sub-directories, just set the path as their name, ex. `my/view`.
 
-  `Modo` (*Mode*): Select between `Independiente` (*standalone*) and `Embebible` (*embeddable*). Embeddable views can be placed inside other views using the Import (*Importar*) component.
+  `Modo` (*Mode*): Select between `Independiente` (*standalone*) and `Embebible` (*embeddable*). Embeddable views can be placed inside other views using the *Import view* ![](img/iconos/importar.png) component.
 
   `Client` (*Client*): Select how will this view be run, `Web` (desktop or mobile, but through a web browser), `Cordova` (hybrid mobile) or `Escritorio` (*Desktop*, with Electron).
 
