@@ -52,7 +52,7 @@ Right now, there's not much we could do here to see it working, so lets move on 
 
 1. Go to the editor and place a text field ![](img/iconos/campo.png).
 
-    *Note:* You can place it above the button by holding the field over the button for one second, then dropping the field on the blue area.
+    *Tip:* You can place it above the button by holding the field over the button for one second, then dropping the field on the blue area.
 
     ![](img/zonas-2.jpg)
 
