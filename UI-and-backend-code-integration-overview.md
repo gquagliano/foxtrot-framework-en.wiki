@@ -44,7 +44,7 @@ Right now, there's not much we can do here, so lets move to the next part.
 
     *Note:* It may happen too fast on localhost. What's happening is that the UI is calling `buttonClicked` on the server, and then the server is calling `sayHi` on the client, which in turn displays the message.
 
-## Submit fields values
+## Submit field values
 
 1. Go to the editor and place a text field ![](img/iconos/campo.png).
 
