@@ -129,7 +129,7 @@ After modifying your models or entities, run *Sync model* ![](img/gestor/sincron
 
     ![](img/propiedades-6.jpg)
 
-    *Note:* There are more complex ways to display values using expressions (enclosed between `{` and `}`) to concatenate values, call functions and so on, but this is the simplest way. [Read more](https://github.com/gquagliano/foxtrot-framework/wiki/Expresiones) (in spanish).
+    *Note:* There are more advanced ways to display values using expressions (enclosed between `{` and `}`) to concatenate values, call functions and so on, but this is the simplest way. [Read more](https://github.com/gquagliano/foxtrot-framework/wiki/Expresiones) (in spanish).
 
 4. Go back to the `listo` function (JS). All that's left to do is assign the `list` to the table. Just like before, we will access the table with `componentes.table` and use the `establecerDatos` (*set data*) function to set its data source.
 
