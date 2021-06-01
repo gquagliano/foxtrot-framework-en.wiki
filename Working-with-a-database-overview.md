@@ -79,7 +79,7 @@ After modifying your models or entities, run *Sync model* ![](img/gestor/sincron
         this.ok=function() {
             ui.alerta("Name saved!");
             //clear the field value
-            //note: there are also methods to clean the whole UI, or all the fields inside a form
+            //note: there are also methods to clear the whole UI, or all the fields inside a form
             componentes.name.valor("");
         };
 
@@ -104,6 +104,8 @@ After modifying your models or entities, run *Sync model* ![](img/gestor/sincron
                 //TODO
             });
         };
+
+    *Note:* You can pass parameters to the server method by just setting them after the function (for instance, `this.servidor.getNames(function...,arg1,arg2,...);`.
 
 3. Go to the editor and build a table. First, add a *Table* component.
 
