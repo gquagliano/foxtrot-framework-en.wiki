@@ -1,6 +1,8 @@
-Your app's code will be located at `foxtrot-directory/desarrollo/aplicaciones/app-name/}` (*desarrollo* meaning *development*, and *aplicaciones*, *applications* or *apps*).
+Your app's code will be located at `foxtrot-directory/desarrollo/aplicaciones/app-name` (*desarrollo* meaning *development*, and *aplicaciones*, *applications* or *apps*).
 
-***Note:*** All the paths will be relative to your app's folder from now on.
+ > ***Note:*** All the paths will be relative to your app's folder from now on.  
+ > 
+ > We will use the `ejemplo` (*sample*) app. So, for example, if you just installed XAMPP, the app's path should be `c:\xampp\htdocs\foxtrot-framework-master\desarrollo\aplicaciones\ejemplo`.
 
 Your client-side code will be inside the `/cliente` (*client*) folder.
 
