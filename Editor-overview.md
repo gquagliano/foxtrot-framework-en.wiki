@@ -28,7 +28,7 @@ You can *double click* components that contain text (a text block, a button or a
 - ![](img/iconos/icono.png) SVG icon (not available yet)
 - ![](img/iconos/imagen.png) Image
 - ![](img/iconos/texto.png) Text block (titles, paragraph or label)
-- ![](img/iconos/agenda.png) Daily schedule (not available yet)
+- ![](img/iconos/agenda.png) Daily schedule (***new*** since 6/7)
 - ![](img/iconos/archivo.png) File upload field
 - ![](img/iconos/buscador.png) Search field
 - ![](img/iconos/campo.png) Text field (single line, multi-line, password, numeric or WYSIWYG)
