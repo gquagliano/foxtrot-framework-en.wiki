@@ -18,9 +18,9 @@ With Foxtrot ORM you can:
 
 3. The files `/servidor/modelo/names.php` and `/servidor/modelo/name.php` should've been created.
 
-    *Note:* You can organize models in subdirectories by setting the path as their names (for example `people/clients`).
+    *Note:* You can organize models in sub-directories by setting the path as their names (for example `people/clients`).
 
-    *Note:* Creating a model is not actually required. You could have just the entity class (`name`) and Foxtrot would create the model automatically. But this is something that cannot be done from the app manager yet.
+    *Note:* Creating a concrete model class is not actually required. You could have just the entity class (ex. `client`) and Foxtrot would create the model automatically. To do this, just check `Crear solo la entidad` (*Create only the entity*) in the New model dialog. If you chose to do so, and you want to place your class in a sub-directory, *set the path in the entity name instead* (ex. model name `clients` and entity name `people/client`).
 
     *Note:* The other files inside `/servidor/modelo` are just samples from the sample app. You can check out all the main options of the ORM using these files and `/controladores/api/pruebas.pub.php`. Read `README.md` (in spanish) for more info.
 
