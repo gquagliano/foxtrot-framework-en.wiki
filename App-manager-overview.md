@@ -20,6 +20,8 @@ When you open http://localhost/foxtrot-framework-master/gestor (`gestor` meaning
 
   `Client` (*Client*): Select how will this view be run, `Web` (desktop or mobile, but through a web browser), `Cordova` (hybrid mobile) or `Escritorio` (*Desktop*, with Electron).
 
+  *Note:* Creating Electron-specific views from the app manager *is not yet supported*, but Foxtrot can already work with Electron using regular *Web* views.
+
 - ![](img/gestor/controlador.png) Create a new backend controller.
 
   `Nombre` (*Name*): Name of the controller. To place controllers in sub-directories, just set the path as their name, ex. `my/controller`.
@@ -33,6 +35,10 @@ When you open http://localhost/foxtrot-framework-master/gestor (`gestor` meaning
   `Entidad` (*Entity*): Name of each element to be stored (singular, ex. `client`).
 
   `Tabla` (*Table*): Fill only if your want the actual database table to have a different name.
+
+  `Crear solo la entidad` (*Create only the entity*): Check if you want to create only the entity class (without a concrete class for the model).
+
+  To place models in sub-directories, just add the path to the model name (ex. `people/clients`); the entity name should not contain `/`. *Except* if you chose to create the only the entity; in such case, add the path *to the entity name* instead (ex. model name `clients` and entity name `people/client`).
 
 - ![](img/gestor/sincronizar.png) Sync models. Creates the tables on the database, and later *updates the tables* after changes in your code.
 
