@@ -26,6 +26,9 @@ We don't offer pre-built releases yet. But building Foxtrot only takes one click
 
 If you see the following message, it's done.
 
+> ### *Warning!*
+> The app manager and the editor are designed for personal use **on a local and private server** (just like a desktop app). Uploading the `/construir` and `/gestor` folders to a shared server will have severe security implications.
+
 ![](img/ok.jpg)
 
 ## Opening the app manager
