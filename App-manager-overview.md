@@ -1,5 +1,8 @@
 When you open http://localhost/foxtrot-framework-master/gestor (`gestor` meaning *manager*), you will see a toolbar on the top an the list of views (*Vistas*) below.
 
+> ### *Warning!*
+> The app manager and the editor are designed for personal use **on a local and private server** (just like a desktop app). Uploading the `/gestor` folder to a shared server will have severe security implications.
+
 ## Toolbar items
 
 - **Aplicación** (*Application* or *App*) Use the dropdown menu to select the current app.
