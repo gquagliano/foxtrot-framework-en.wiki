@@ -1,5 +1,8 @@
 You can launch the editor from the app manager by creating a new view (![](img/gestor/vista.png)) or by clicking on a view (or on its ![](img/gestor/editar.png) icon).
 
+> ### *Warning!*
+> The app manager and the editor are designed for personal use **on a local and private server** (just like a desktop app). Uploading the `/gestor` folder to a shared server will have severe security implications.
+
 ![](img/editor.jpg)
 
 To place a new component, just grab it from the toolbox and drop it on the view. You can place it on the body or inside any other component that allows children.
