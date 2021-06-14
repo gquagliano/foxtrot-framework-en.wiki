@@ -20,14 +20,14 @@ We don't offer pre-built releases yet. But building Foxtrot only takes one click
    You can rename `foxtrot-framework-master`, or extract everything directly on your server's document root; if you do so, just change the links on the 
    following steps as required.
 
+> ### *Warning!*
+> The app manager and the editor are designed for personal use **on a local and private server** (just like a desktop app). Uploading the `/construir` and `/gestor` folders to a shared server will have severe security implications.
+
 3. Open http://localhost/foxtrot-framework-master/construir in your browser.
 
 4. Click `Construir Foxtrot` *(Build Foxtrot)*.
 
 If you see the following message, it's done.
-
-> ### *Warning!*
-> The app manager and the editor are designed for personal use **on a local and private server** (just like a desktop app). Uploading the `/construir` and `/gestor` folders to a shared server will have severe security implications.
 
 ![](img/ok.jpg)
 
