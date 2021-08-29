@@ -49,6 +49,10 @@ When you open http://localhost/foxtrot-framework-master/gestor (`gestor` meaning
 
 - ![](img/gestor/embebible.png) Build the hybrid app. Prepares the files to be copied from the `/embible` folder to the Cordova app (its `www` directory). It can also configure, build and launch the Cordova app if the local server allows it (may require extra configuration).
 
+    > **Note:** Given the nature of the manager as a script run by the Apache service, it cannot launch processes with GUI, like Electron apps or emulators. But it can leave everything ready to launch, so the only thing left to do manually is run, for instance, `cordova run electron`.
+
+    > *Note:* When targeting Electron, Foxtrot provides a straightforward method to access the Electron window, which is inaccesible by default on Cordova: `ui.obtenerElectron()`.
+
 - ![](img/gestor/produccion.png) Build the web app. Prepares the files to be uploaded from the `/produccion` folder to the server.
 
 ## View list
